@@ -25,9 +25,9 @@
             justify-content: center;
         }
 
-        /* Contenitore principale che simula la larghezza del tuo blog */
+        /* Contenitore principale LARGATO! */
         .blog-container {
-            max-width: 1100px; /* Larghezza simile a quella attuale del tuo blog */
+            max-width: 1400px; /* Prima era 1100px. Ora più largo */
             width: 100%;
             background: #fffef7;
             box-shadow: 0 8px 30px rgba(0,0,0,0.03);
@@ -85,22 +85,22 @@
             background: #f4efe7;
         }
 
-        /* ----- LAYOUT: POST + SIDEBAR (simula il tuo blog) ----- */
+        /* ----- LAYOUT: POST + SIDEBAR (con nuovo bilanciamento) ----- */
         .blog-main {
             display: flex;
-            gap: 30px;
+            gap: 40px; /* Prima era 30px. Ora più spazio tra colonne */
             flex-wrap: wrap;
         }
 
         .blog-posts {
-            flex: 2;
+            flex: 3; /* Prima era 2. Ora i post occupano più spazio */
             min-width: 300px;
         }
 
         .blog-sidebar {
             flex: 1;
             min-width: 200px;
-            max-width: 320px;
+            max-width: 280px; /* Prima era 320px. Ora la sidebar è più stretta */
             background: #f9f3e8;
             padding: 20px;
             border-radius: 16px;
@@ -164,6 +164,16 @@
 
         .post-footer a:hover {
             text-decoration: underline;
+        }
+
+        /* ----- IMMAGINI PIÙ GRANDI NEI POST ----- */
+        .post-body img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            margin: 20px auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
         }
 
         /* ----- CORNICE VIDEO (come nel tuo blog) ----- */
@@ -246,7 +256,7 @@
             color: #777;
         }
 
-        /* ----- RESPONSIVE (per testare anche da telefono) ----- */
+        /* ----- RESPONSIVE (per telefono) ----- */
         @media (max-width: 700px) {
             .blog-main {
                 flex-direction: column;
@@ -285,7 +295,7 @@
     <!-- CORPO PRINCIPALE: POST + SIDEBAR -->
     <div class="blog-main">
 
-        <!-- COLONNA POST -->
+        <!-- COLONNA POST (ora più larga) -->
         <main class="blog-posts">
 
             <!-- POST 1 -->
@@ -295,9 +305,11 @@
                 </h2>
                 <div class="post-body">
                     <p><strong>🕯️ Dal Vangelo secondo Matteo 13,54-58</strong></p>
+                    <!-- Immagine di prova più grande -->
+                    <img src="https://via.placeholder.com/800x400/f4efe7/6b3e1c?text=Immagine+del+Santo" alt="Immagine di prova">
                     <p>In quel tempo, Gesù, venuto nella sua patria, insegnava nella loro sinagoga e la gente rimaneva stupita...</p>
                     <blockquote>«Un profeta non è disprezzato se non nella sua patria e in casa sua».</blockquote>
-                    <p>Questa è una riflessione di prova per vedere come appaiono i nuovi colori e i font nel tuo blog.</p>
+                    <p>Questa è una riflessione di prova per vedere come appaiono i nuovi colori, i font e le immagini più grandi nel tuo blog.</p>
                 </div>
                 <!-- CORNICE VIDEO (simulata) -->
                 <div class="video-frame">
@@ -308,7 +320,7 @@
                 </div>
             </article>
 
-            <!-- POST 2 (breve, per testare la lista) -->
+            <!-- POST 2 (breve) -->
             <article class="post">
                 <h2 class="post-title">
                     <a href="#">"Il Regno dei cieli è simile a un tesoro nascosto" – 2 Agosto 2026 – XVIII Domenica – Vangelo del giorno</a>
@@ -325,7 +337,7 @@
 
         </main>
 
-        <!-- SIDEBAR (con widget simulati) -->
+        <!-- SIDEBAR (ora più stretta) -->
         <aside class="blog-sidebar">
 
             <div class="sidebar-widget">
